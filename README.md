@@ -145,7 +145,7 @@ performance.
 The program already uses large streaming buffers and concurrent worker threads.
 For the fastest practical transfers:
 
-1. Use wired Gigabit, 2.5 Gigabit, or 10 Gigabit Ethernet instead of WiFi.
+1. Use a 5 GHz or 6 GHz Wi-Fi network when available; keep both devices near the access point.
 2. Keep both source and destination on SSDs or NVMe drives.
 3. Avoid running unrelated disk-heavy applications during a transfer.
 4. Use one client per destination unless multiple independent transfers are needed.
